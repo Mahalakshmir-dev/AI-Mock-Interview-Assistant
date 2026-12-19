@@ -47,4 +47,5 @@ their answers.
 - AI_Mock_Interview_Project.zip
 
 ## Author
-Your Name
+Mahalakshmi R
+
