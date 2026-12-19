@@ -1,0 +1,74 @@
+AI MOCK INTERVIEW REPORT
+==================================================
+Session ID: INT001
+Date: 2026-12-19 05:41:46
+Total Questions: 4
+Overall Score: 39.0/100
+
+DETAILED PERFORMANCE
+==================================================
+
+Question 1:
+What is the difference between supervised and unsupervised learning?
+
+Your Answer:
+Supervised learning uses labeled data to train a model and predict outcomes. Unsupervised learning uses unlabeled data to find hidden patterns and groups in the data. Both are machine learning techniques used for data analysis and prediction.
+
+Score: 42/100
+
+Feedback:
+- Good response length and detail
+- Well-structured response
+
+Recommendations:
+- Practice structuring answers using the STAR method
+--------------------------------------------------
+
+Question 2:
+Tell me about yourself.
+
+Your Answer:
+I am a computer science student interested in Python, Data Science and Artificial Intelligence. I have basic knowledge of Python programming, data analysis and machine learning. I have worked on a Medical Data Visualizer project using Python, Pandas and Matplotlib. I am eager to learn new technologies, improve my technical skills and gain practical experience through this internship.
+
+Score: 42/100
+
+Feedback:
+- Good response length and detail
+- Well-structured response
+
+Recommendations:
+- Practice structuring answers using the STAR method
+--------------------------------------------------
+
+Question 3:
+Describe a challenging situation you faced.
+
+Your Answer:
+During my Medical Data Visualizer project, I faced challenges in cleaning the dataset and creating accurate visualizations. Initially, I had some errors in my Python code. I solved them by carefully checking the code, learning from errors and testing each step. I successfully created data visualizations using Pandas, Matplotlib and Seaborn. This experience improved my problem-solving skills and gave me confidence in Python programming.
+
+Score: 40/100
+
+Feedback:
+- Good response length and detail
+- Well-structured response
+
+Recommendations:
+- Practice structuring answers using the STAR method
+--------------------------------------------------
+
+Question 4:
+What is a list in Python?
+
+Your Answer:
+A list in Python is a collection of items stored in a single variable. Lists are ordered, changeable and allow duplicate values. A list is created using square brackets. For example, numbers = [10, 20, 30, 40]. We can add, remove and modify elements in a list.
+
+Score: 32/100
+
+Feedback:
+- Good response length and detail
+- Well-structured response
+
+Recommendations:
+- Include more relevant keywords
+- Practice structuring answers using the STAR method
+--------------------------------------------------

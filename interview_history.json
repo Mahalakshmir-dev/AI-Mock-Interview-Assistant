@@ -1,0 +1,63 @@
+[
+    {
+        "session_id": "INT001",
+        "date": "2026-12-19 05:41:46",
+        "total_questions": 4,
+        "total_score": 39.0,
+        "responses": [
+            {
+                "question": "What is the difference between supervised and unsupervised learning?",
+                "category": "technical",
+                "response": "Supervised learning uses labeled data to train a model and predict outcomes. Unsupervised learning uses unlabeled data to find hidden patterns and groups in the data. Both are machine learning techniques used for data analysis and prediction.",
+                "score": 42,
+                "feedback": [
+                    "Good response length and detail",
+                    "Well-structured response"
+                ],
+                "recommendations": [
+                    "Practice structuring answers using the STAR method"
+                ]
+            },
+            {
+                "question": "Tell me about yourself.",
+                "category": "introduction",
+                "response": "I am a computer science student interested in Python, Data Science and Artificial Intelligence. I have basic knowledge of Python programming, data analysis and machine learning. I have worked on a Medical Data Visualizer project using Python, Pandas and Matplotlib. I am eager to learn new technologies, improve my technical skills and gain practical experience through this internship.",
+                "score": 42,
+                "feedback": [
+                    "Good response length and detail",
+                    "Well-structured response"
+                ],
+                "recommendations": [
+                    "Practice structuring answers using the STAR method"
+                ]
+            },
+            {
+                "question": "Describe a challenging situation you faced.",
+                "category": "behavioral",
+                "response": "During my Medical Data Visualizer project, I faced challenges in cleaning the dataset and creating accurate visualizations. Initially, I had some errors in my Python code. I solved them by carefully checking the code, learning from errors and testing each step. I successfully created data visualizations using Pandas, Matplotlib and Seaborn. This experience improved my problem-solving skills and gave me confidence in Python programming.",
+                "score": 40,
+                "feedback": [
+                    "Good response length and detail",
+                    "Well-structured response"
+                ],
+                "recommendations": [
+                    "Practice structuring answers using the STAR method"
+                ]
+            },
+            {
+                "question": "What is a list in Python?",
+                "category": "coding",
+                "response": "A list in Python is a collection of items stored in a single variable. Lists are ordered, changeable and allow duplicate values. A list is created using square brackets. For example, numbers = [10, 20, 30, 40]. We can add, remove and modify elements in a list.",
+                "score": 32,
+                "feedback": [
+                    "Good response length and detail",
+                    "Well-structured response"
+                ],
+                "recommendations": [
+                    "Include more relevant keywords",
+                    "Practice structuring answers using the STAR method"
+                ]
+            }
+        ]
+    }
+]
